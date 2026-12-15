@@ -15,17 +15,17 @@ const CONTACT_INFO = [
   {
     icon: MapPin,
     label: "Address",
-    value: "Laitkynsew Village, Cherrapunjee, Meghalaya 793108",
+    value: "Bhubaneswar, Odisha",
   },
   {
     icon: Phone,
     label: "Phone",
-    value: "+91 98765 43210",
+    value: "+91 1234567890",
   },
   {
     icon: Mail,
     label: "Email",
-    value: "hello@misthaven.in",
+    value: "hello@abc.in",
   },
   {
     icon: Clock,

@@ -1,18 +1,18 @@
 export const SITE_NAME = "Aranya";
-export const SITE_TAGLINE = "A Meghalaya Wilderness Retreat";
+export const SITE_TAGLINE = "A Odisha Wilderness Retreat";
 export const SITE_DESCRIPTION =
-  "Aranya is a premium eco-luxury retreat in the hills of Meghalaya — where ancient forest, living architecture, and the art of deep rest converge.";
+  "Aranya is a premium eco-luxury retreat in the hills of Bhubaneswar — where ancient forest, living architecture, and the art of deep rest converge.";
 export const SITE_URL = "https://aranya.in";
 
 export const CONTACT_EMAIL = "stay@aranya.in";
-export const CONTACT_PHONE = "+91 94361 00000";
-export const CONTACT_ADDRESS = "Near Cherrapunji, East Khasi Hills, Meghalaya 793108, India";
-export const WHATSAPP_NUMBER = "+919436100000";
+export const CONTACT_PHONE = "+91 1234567890";
+export const CONTACT_ADDRESS = "Bhubaneswar,Odisha, India";
+export const WHATSAPP_NUMBER = "+91 1234567890";
 
 export const SOCIAL_LINKS = {
-  instagram: "https://instagram.com/aranyameghalaya",
-  facebook: "https://facebook.com/aranyameghalaya",
-  youtube: "https://youtube.com/@aranyameghalaya",
+  instagram: "https://instagram.com/aranya",
+  facebook: "https://facebook.com/aranya",
+  youtube: "https://youtube.com/@aranya",
 };
 
 export const BOOKING_LEAD_DAYS = 2;
