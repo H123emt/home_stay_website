@@ -61,7 +61,7 @@ export default function Navbar() {
                 isDark ? "text-[#112211]" : "text-[#F9FBF9]"
               )}
             >
-              Meghalaya
+              Bhubaneswar, Odisha
             </span>
           </Link>
 

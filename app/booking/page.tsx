@@ -6,7 +6,7 @@ import ScrollReveal from "@/components/animations/ScrollReveal";
 
 export const metadata: Metadata = {
   title: "Book Your Stay | Misthaven",
-  description: "Reserve your luxury sanctuary in the mist-covered hills of Meghalaya.",
+  description: "Reserve your luxury sanctuary in the mist-covered hills of Bhubaneswar, Odisha.",
 };
 
 export default function BookingPage() {

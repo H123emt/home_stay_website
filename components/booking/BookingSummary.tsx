@@ -122,7 +122,7 @@ const BookingSummary: FC<BookingSummaryProps> = ({ form }) => {
                   Location
                 </span>
                 <span className="text-white">
-                  Cherrapunjee, Meghalaya
+                  Bhubaneswar, Odisha
                 </span>
               </div>
             </div>

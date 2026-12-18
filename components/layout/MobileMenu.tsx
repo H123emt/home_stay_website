@@ -75,7 +75,7 @@ export default function MobileMenu({ open, onClose }: MobileMenuProps) {
                   {SITE_NAME}
                 </span>
                 <span className="text-[8px] font-light uppercase tracking-[0.4em] text-[#F9FBF9]/40">
-                  Meghalaya
+                  Bhubaneswar, Odisha
                 </span>
               </div>
               <button

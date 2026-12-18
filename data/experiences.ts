@@ -7,7 +7,7 @@ export const experiences: Experience[] = [
     title: "Living Root Bridge Trek",
     subtitle: "Walk on centuries of living architecture",
     description:
-      "Descend into the ancient forest valleys to witness Meghalaya's most extraordinary feat of bioengineering — bridges grown from the aerial roots of rubber fig trees over 500 years. Our expert Khasi guides lead you through trails unchanged for generations.",
+      "Descend into the ancient forest valleys to witness Bhubaneswar, Odisha's most extraordinary feat of bioengineering — bridges grown from the aerial roots of rubber fig trees over 500 years. Our expert Khasi guides lead you through trails unchanged for generations.",
     category: "nature",
     duration: "6–8 hours",
     groupSize: "2–8 guests",
@@ -88,7 +88,7 @@ export const experiences: Experience[] = [
     title: "Waterfall Rappelling",
     subtitle: "Descend into the heart of the falls",
     description:
-      "Meghalaya is home to some of India's most dramatic waterfalls. Our certified adventure guides lead you on a single and double-drop rappel down a pristine 60m waterfall hidden deep in the forest. Suitable for beginners with full safety certification.",
+      "Bhubaneswar, Odisha is home to some of India's most dramatic waterfalls. Our certified adventure guides lead you on a single and double-drop rappel down a pristine 60m waterfall hidden deep in the forest. Suitable for beginners with full safety certification.",
     category: "adventure",
     duration: "5 hours",
     groupSize: "2–8 guests",

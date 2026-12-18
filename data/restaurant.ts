@@ -10,7 +10,7 @@ export const restaurantInfo: RestaurantInfo = {
   name: "The Cherapunji Table",
   tagline: "Where the clouds descend to dine",
   description:
-    "Nestled amidst the mists of the world's wettest place, our kitchen celebrates the rich culinary heritage of Meghalaya — slow-cooked meats, foraged herbs, and mountain-fresh produce. Every plate tells a story of the land.",
+    "Nestled amidst the mists of the world's wettest place, our kitchen celebrates the rich culinary heritage of Bhubaneswar, Odisha — slow-cooked meats, foraged herbs, and mountain-fresh produce. Every plate tells a story of the land.",
   openingHours: {
     breakfast: "7:00 AM – 10:30 AM",
     lunch: "12:30 PM – 3:00 PM",
@@ -309,7 +309,7 @@ export const chefSpecials: ChefSpecial[] = [
     id: "cs3",
     name: "Monsoon Tasting Menu",
     description:
-      "A curated five-course journey through Meghalayan flavours — changes weekly with the season. Perfect for two guests seeking the full experience.",
+      "A curated five-course journey through Odisha flavours — changes weekly with the season. Perfect for two guests seeking the full experience.",
     image: "/images/restaurant/restaurant2.jpg",
     highlight: "Seasonal",
   },

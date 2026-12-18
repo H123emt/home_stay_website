@@ -7,7 +7,7 @@ import ScrollReveal from "@/components/animations/ScrollReveal";
 
 export const metadata: Metadata = {
   title: "Experiences | Misthaven",
-  description: "Curated immersive experiences in the living forests of Meghalaya.",
+  description: "Curated immersive experiences in the living forests of Bhubaneswar, Odisha.",
 };
 
 export default function ExperiencesPage() {

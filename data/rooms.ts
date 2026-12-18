@@ -77,7 +77,7 @@ export const rooms: Room[] = [
     name: "Slate Valley Cottage",
     tagline: "Stone walls, warm light, limitless quiet",
     description:
-      "Constructed entirely from locally-quarried wet slate, this two-bedroom cottage embodies the raw geological soul of Meghalaya. A private garden with a fire pit, clawfoot bathtub with valley views, and a fully-equipped kitchen for those who prefer the intimacy of their own space.",
+      "Constructed entirely from locally-quarried wet slate, this two-bedroom cottage embodies the raw geological soul of Bhubaneswar, Odisha. A private garden with a fire pit, clawfoot bathtub with valley views, and a fully-equipped kitchen for those who prefer the intimacy of their own space.",
     category: "cottage",
     maxGuests: 4,
     bedrooms: 2,

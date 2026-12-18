@@ -25,12 +25,12 @@ const luxuriousRoman = Luxurious_Roman({
 });
 
 export const metadata: Metadata = {
-  title: "Misthaven | Luxury Homestay in Meghalaya",
+  title: "Misthaven | Luxury Homestay in Bhubaneswar, Odisha",
   description:
-    "An exclusive luxury eco-retreat nestled in the living root bridge forests of Cherrapunjee, Meghalaya. Immersive nature, unmatched serenity.",
-  keywords: ["Meghalaya", "luxury homestay", "eco-tourism", "Cherrapunjee", "nature retreat"],
+    "An exclusive luxury eco-retreat nestled in the living root bridge forests of Bhubaneswar, Odisha. Immersive nature, unmatched serenity.",
+  keywords: ["Bhubaneswar", "Odisha", "luxury homestay", "eco-tourism", "nature retreat"],
   openGraph: {
-    title: "Misthaven | Luxury Homestay in Meghalaya",
+    title: "Misthaven | Luxury Homestay in Bhubaneswar, Odisha",
     description: "Immersive luxury in the Scotland of the East.",
     type: "website",
   },

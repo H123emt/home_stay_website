@@ -142,7 +142,7 @@ const BookingForm: FC = () => {
 
         <p className="mx-auto max-w-md text-[#2D3748]">
           Thank you, {form.guestDetails.firstName}. We&apos;ve sent a confirmation
-          to {form.guestDetails.email}. We look forward to welcoming you to Meghalaya.
+          to {form.guestDetails.email}. We look forward to welcoming you to Bhubaneswar, Odisha.
         </p>
       </motion.div>
     );

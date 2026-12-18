@@ -63,7 +63,7 @@ export default function ContactPage() {
           <SectionTitle
             eyebrow="Get In Touch"
             title="Let's Plan Your Stay"
-            subtitle="Our concierge team is ready to craft your perfect Meghalaya escape — reach out and we'll respond within 24 hours."
+            subtitle="Our concierge team is ready to craft your perfect Bhubaneswar, Odisha escape — reach out and we'll respond within 24 hours."
             align="center"
           />
         </ScrollReveal>

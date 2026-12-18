@@ -112,7 +112,7 @@ export default function RestaurantSection() {
             Dishes that define us
           </h2>
           <p className="text-stone-500 text-sm mt-3 max-w-lg leading-relaxed">
-            Curated by our head chef — each plate is a celebration of Meghalayan
+            Curated by our head chef — each plate is a celebration of Odisha
             terroir and culinary tradition.
           </p>
         </div>

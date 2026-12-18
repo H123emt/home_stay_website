@@ -79,7 +79,7 @@ export default function WeatherWidget() {
               Live Weather
             </p>
             <p className="mt-1 text-xs font-medium text-[#2A2A2A]">
-              {data?.location ?? "Cherrapunji, Meghalaya"}
+              {data?.location ?? "Bhubaneswar, Odisha"}
             </p>
           </div>
 

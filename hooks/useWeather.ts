@@ -5,7 +5,7 @@ import type { WeatherState, WeatherData, WeatherForecastDay } from "@/types/weat
 import { WEATHER_REFRESH_INTERVAL } from "@/lib/constants";
 
 const FALLBACK_WEATHER: WeatherData = {
-  location: "Cherrapunji, Meghalaya",
+  location: "Bhubaneswar, Odisha",
   temperature: 16,
   feelsLike: 13,
   humidity: 94,

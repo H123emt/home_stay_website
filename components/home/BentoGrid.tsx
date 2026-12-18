@@ -126,7 +126,7 @@ export default function BentoGrid() {
               <div className="relative h-full min-h-[300px]">
                 <Image
                   src="/images/gallery/home_stay2.png"
-                  alt="Ancient forest trail in Meghalaya"
+                  alt="Ancient forest trail in Bhubaneswar, Odisha"
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                   sizes="(max-width: 768px) 100vw, 33vw"
